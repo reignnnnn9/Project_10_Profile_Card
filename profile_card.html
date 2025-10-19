@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card Builder</title>
+    <style>
+        .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+        .profile-card { 
+            border: 2px solid #333; 
+            padding: 20px; 
+            margin: 20px 0; 
+            border-radius: 10px;
+            text-align: center;
+        }
+        .profile-card img { 
+            width: 150px; 
+            height: 150px; 
+            border-radius: 50%; 
+            object-fit: cover;
+        }
+        .controls { margin: 20px 0; }
+        .controls input, .controls button { 
+            margin: 5px; 
+            padding: 8px; 
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .hidden { display: none; }
+    </style>
+</head>
+<body id="main" class="main">
+    <div class="container">
+        <h1>Profile Card Builder</h1>
+        
+        <div class="controls">
+            <input type="text" id="name-input" placeholder="Enter name">
+            <input type="text" id="title-input" placeholder="Enter job title">
+            <input type="text" id="bio-input" placeholder="Enter bio">
+            <button id="update-card">Update Card</button>
+            <button id="toggle-theme">Toggle Theme</button>
+        </div>
+        
+        <div id="profile-card" class="profile-card">
+            <img id="profile-image" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/78938bee-3e8b-495f-b529-422488d88a87/ddtrj51-fc5becf2-032b-42a3-9b2f-869e1d84c2fe.png/v1/fill/w_800,h_800/gundam_barbatos_fanart_head_by_kyzson_ddtrj51-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi83ODkzOGJlZS0zZThiLTQ5NWYtYjUyOS00MjI0ODhkODhhODcvZGR0cmo1MS1mYzViZWNmMi0wMzJiLTQyYTMtOWIyZi04NjllMWQ4NGMyZmUucG5nIiwiaGVpZ2h0IjoiPD04MDAiLCJ3aWR0aCI6Ijw9ODAwIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLndhdGVybWFyayJdLCJ3bWsiOnsicGF0aCI6Ii93bS83ODkzOGJlZS0zZThiLTQ5NWYtYjUyOS00MjI0ODhkODhhODcva3l6c29uLTQucG5nIiwib3BhY2l0eSI6OTUsInByb3BvcnRpb25zIjowLjQ1LCJncmF2aXR5IjoiY2VudGVyIn19.iM_ylhESerYs5ei7f3tGBKEE-1_F3Tr5kvtU1dk3thU" alt="Profile Image">
+            <h2 id="profile-name">Your Name</h2>
+            <h3 id="profile-title">Your Title</h3>
+            <p id="profile-bio">Your bio goes here...</p>
+        </div>
+
+        <div id="output"></div>
+    </div>
+    
+    <script src="profile_card.js"></script>
+</body>
+</html>
